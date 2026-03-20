@@ -24,11 +24,16 @@ public class MoveLeft : MonoBehaviour
         if (!playerController.gameOver)
         {
             transform.Translate(Vector3.left * Time.deltaTime * speed);
-            /*if (runAction.triggered && !playerController.gameOver)
+            /*if (Input.GetButton(KeyCode.LeftShift))
+            {
+                transform.Translate(Vector3.left * Time.deltaTime * (speed * 2));
+            }*/
+            /*if (runAction.triggered)
             {
                 speed *= 2;
+                Debug.Log($"{runAction}");
             }
-            else if ( !runAction.triggered && !playerController.gameOver)
+            else if ( !runAction.triggered)
             {
                 speed *= 1;
             }*/
@@ -39,4 +44,6 @@ public class MoveLeft : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+
 }
